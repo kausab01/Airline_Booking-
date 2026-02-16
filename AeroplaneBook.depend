@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1744028459 source:c:\users\kanad\onedrive\desktop\hotel managrment system\aeroplanebook\main.c
+	<stdio.h>
+	<string.h>
+
